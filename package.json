@@ -3,11 +3,15 @@
   "version": "0.1.0",
   "description": "NeoPTO UI components",
   "license": "MIT",
-  "main": "dist/index.js",          
-  "module": "dist/index.mjs",       
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
-  "sideEffects": ["dist/index.css"],
-  "files": ["dist"],
+  "sideEffects": [
+    "dist/index.css"
+  ],
+  "files": [
+    "dist"
+  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -22,7 +26,8 @@
     "build": "tsup && pnpm run build:css",
     "build:css": "tailwindcss -i ./src/styles.css -o ./dist/index.css --minify",
     "sb:build": "storybook build -o storybook-static",
-    "test": "vitest run"
+    "test": "vitest run",
+    "release": "pnpm build && changeset publish"
   },
   "peerDependencies": {
     "react": ">=18 <20",
@@ -34,6 +39,7 @@
     "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {
+    "@changesets/cli": "^2.29.5",
     "@storybook/addon-a11y": "^9.1.2",
     "@storybook/addon-docs": "^9.1.2",
     "@storybook/react": "9.1.2",
