@@ -1,11 +1,10 @@
+import "./globals.css";        // includes nextra-theme-docs/style.css
+import "@neopto/ui/style.css";
 import { ReactNode } from "react";
 import { Footer, Layout, Navbar } from 'nextra-theme-docs'
 import { Head } from 'nextra/components'
 import Image from 'next/image';
 import { getPageMap } from 'nextra/page-map'
-import "./globals.css";        // includes nextra-theme-docs/style.css
-import "nextra-theme-docs/style.css";
-import "@neopto/ui/style.css";
 import { poppins, roboto } from "./fonts";
 
 export const metadata = {
