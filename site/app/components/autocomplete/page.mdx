@@ -1,0 +1,370 @@
+import Live from "../Live";
+
+# Autocomplete
+
+A searchable dropdown component with floating label design. Perfect for selecting from large datasets with real-time search functionality and elegant animations.
+
+###
+
+<Live
+  code={`function App() {
+  const [selected, setSelected] = React.useState(null);
+  const members = [
+    "Chatty Owl",
+    "Wise Cat",
+    "Anonymous Rabbit",
+    "Classy Penguin",
+    "Lazy Dog"
+  ];
+  return (
+    <div style={{padding: 16, width: 400}}>
+      <Autocomplete
+        title="Choose a member"
+        options={members}
+        selectedOption={selected}
+        onSelect={setSelected}
+        placeholder="Search for members..."
+      />
+    </div>
+  )
+}`}
+/>
+
+## Usage
+
+```tsx
+import { Autocomplete } from "@neopto/ui";
+
+const [selected, setSelected] = useState(null);
+const members = [
+  "Chatty Owl",
+  "Wise Cat",
+  "Anonymous Rabbit",
+  "Classy Penguin",
+  "Lazy Dog",
+];
+return (
+  <div style={{ padding: 16, width: 400 }}>
+    <Autocomplete
+      title="Choose a member"
+      options={members}
+      selectedOption={selected}
+      onSelect={setSelected}
+      placeholder="Search for members..."
+    />
+  </div>
+);
+```
+
+## Advanced usage
+
+Use `options: []{
+      label: String,
+      value: any
+    }` for custom data
+
+#
+
+<Live
+  code={`function App() {
+  const [selected, setSelected] = React.useState(null);
+  const members = [
+    {
+      label: 'Dog group',
+      value: 'dog_group'
+    },
+    {
+      label: 'Cat group',
+      value: 'cat_group'
+    },
+    {
+      label: 'Rabbit group',
+      value: 'rabbit'
+    }
+  ];
+  return (
+    <div style={{padding: 16, width: 400}}>
+      <Autocomplete
+        title="Choose a member"
+        options={members}
+        selectedOption={selected}
+        onSelect={setSelected}
+        getOptionLabel={(option) => option.label}
+        placeholder="Search for members..."
+      />
+    </div>
+  )
+}`}
+/>
+
+```tsx
+import { Autocomplete } from "@neopto/ui";
+
+const [selected, setSelected] = useState(null);
+const members = [
+  {
+    label: "Dog group",
+    value: "dog_group",
+  },
+  {
+    label: "Cat group",
+    value: "cat_group",
+  },
+  {
+    label: "Rabbit group",
+    value: "rabbit",
+  },
+];
+return (
+  <div style={{ padding: 16, width: 400 }}>
+    <Autocomplete
+      title="Choose a member"
+      options={members}
+      selectedOption={selected}
+      onSelect={setSelected}
+      getOptionLabel={(option) => option.label}
+      placeholder="Search for members..."
+    />
+  </div>
+);
+```
+
+## With icons
+
+Autocomplete can handle group icon + member icons together or individually;
+
+#
+
+<Live
+  code={`function App() {
+  const [selected, setSelected] = React.useState(null);
+  const members = [
+    {
+      label: 'Dog group',
+      value: 'dog_group',
+      image: '/assets/avatar/sample1.png',
+      group: [
+        { name: 'Wise Cat', image: '/assets/avatar/sample2.png' },
+        { name: 'Classy Penguin', image: '/assets/avatar/sample3.png' }
+      ]
+    },
+    {
+      label: 'Cat group',
+      value: 'cat_group',
+      image: '/assets/avatar/sample2.png',
+      group: [
+        { name: 'Chatty Owl' },
+        { name: 'Lazy Dog', image: '/assets/avatar/sample1.png' }
+      ]
+    },
+    {
+      label: 'Rabbit group',
+      value: 'rabbit',
+      group: [
+        { name: 'Anonymous Rabbit' },
+        { name: 'Quiet Chameleon' }
+      ]
+    }
+  ];
+  return (
+    <div style={{padding: 16, width: 400}}>
+      <Autocomplete
+        title="Choose a group"
+        options={members}
+        selectedOption={selected}
+        onSelect={setSelected}
+        placeholder="Search for members..."
+      />
+    </div>
+  )
+}`}
+/>
+
+<Live
+  code={`function App() {
+  const [selected, setSelected] = React.useState(null);
+  const members = [
+    {
+      label: 'Dog group',
+      value: 'dog_group',
+      image: '/assets/avatar/sample1.png'
+    },
+    {
+      label: 'Cat group',
+      value: 'cat_group',
+      image: '/assets/avatar/sample2.png',
+    },
+    {
+      label: 'Rabbit group',
+      value: 'rabbit'
+    }
+  ];
+  return (
+    <div style={{padding: 16, width: 400}}>
+      <Autocomplete
+        title="Choose a group"
+        options={members}
+        selectedOption={selected}
+        onSelect={setSelected}
+        placeholder="Search for members..."
+      />
+    </div>
+  )
+}`}
+/>
+<Live
+  code={`function App() {
+  const [selected, setSelected] = React.useState(null);
+  const members = [
+    {
+      label: 'Dog group',
+      value: 'dog_group',
+      group: [
+        { name: 'Wise Cat', image: '/assets/avatar/sample2.png' },
+        { name: 'Classy Penguin', image: '/assets/avatar/sample3.png' }
+      ]
+    },
+    {
+      label: 'Cat group',
+      value: 'cat_group',
+      group: [
+        { name: 'Chatty Owl' },
+        { name: 'Lazy Dog', image: '/assets/avatar/sample1.png' }
+      ]
+    },
+    {
+      label: 'Rabbit group',
+      value: 'rabbit',
+      group: [
+        { name: 'Anonymous Rabbit' },
+        { name: 'Quiet Chameleon' }
+      ]
+    }
+  ];
+  return (
+    <div style={{padding: 16, width: 400}}>
+      <Autocomplete
+        title="Choose a group"
+        options={members}
+        selectedOption={selected}
+        onSelect={setSelected}
+        placeholder="Search for members..."
+      />
+    </div>
+  )
+}`}
+/>
+
+## Usage
+
+```tsx
+import { Autocomplete } from "@neopto/ui";
+
+const [selected, setSelected] = useState(null);
+const members = [
+  {
+    label: "Dog group",
+    value: "dog_group",
+    image: "/assets/avatar/sample1.png",
+    group: [
+      { name: "Wise Cat", image: "/assets/avatar/sample2.png" },
+      { name: "Classy Penguin", image: "/assets/avatar/sample3.png" },
+    ],
+  },
+  {
+    label: "Cat group",
+    value: "cat_group",
+    image: "/assets/avatar/sample2.png",
+    group: [
+      { name: "Chatty Owl" },
+      { name: "Lazy Dog", image: "/assets/avatar/sample1.png" },
+    ],
+  },
+  {
+    label: "Rabbit group",
+    value: "rabbit",
+    group: [{ name: "Anonymous Rabbit" }, { name: "Quiet Chameleon" }],
+  },
+];
+return (
+  <div style={{ padding: 16, width: 400 }}>
+    <Autocomplete
+      title="Choose a group"
+      options={members}
+      selectedOption={selected}
+      onSelect={setSelected
+      placeholder="Search for members..."
+    />
+  </div>
+);
+```
+
+## Component States
+
+### Disabled State
+
+<Live
+  code={`function App() {
+  const [selected, setSelected] = React.useState('Chatty Owl');
+  const members = [
+    "Chatty Owl",
+    "Wise Cat",
+    "Anonymous Rabbit",
+    "Classy Penguin",
+    "Lazy Dog"
+  ];
+  
+  return (
+    <div style={{padding: 16, width: 400}}>
+      <Autocomplete
+        title="Disabled Autocomplete"
+        options={members}
+        selectedOption={selected}
+        onSelect={setSelected}
+        placeholder="Cannot interact..."
+        disabled
+      />
+    </div>
+  )
+}`}
+/>
+
+### Pre-selected Value
+
+<Live
+  code={`function App() {
+  const [selected, setSelected] = React.useState('Chatty Owl');
+  const members = [
+    "Chatty Owl",
+    "Wise Cat",
+    "Anonymous Rabbit",
+    "Classy Penguin",
+    "Lazy Dog"
+  ];
+  
+  return (
+    <div style={{padding: 16, width: 400}}>
+      <Autocomplete
+        title="Pre-selected member"
+        options={members}
+        selectedOption={selected}
+        onSelect={setSelected}
+        placeholder="Search for fruits..."
+      />
+    </div>
+  )
+}`}
+/>
+
+### Props
+
+| Prop             | Type                                                     | Default | Description                                     |
+| ---------------- | -------------------------------------------------------- | ------- | ----------------------------------------------- |
+| `title`          | `string`                                                 | -       | Label text displayed above the input (required) |
+| `options`        | `AutocompleteOption[] \| string[]`                       | -       | Array of options to display (required)          |
+| `selectedOption` | `AutocompleteOption \| string \| null`                   | -       | Currently selected option (required)            |
+| `onSelect`       | `(option: AutocompleteOption \| string \| null) => void` | -       | Callback when option is selected (required)     |
+| `placeholder`    | `string`                                                 | `''`    | Placeholder text for input                      |
+| `disabled`       | `boolean`                                                | `false` | Whether component is disabled                   |
+| `maxHeight`      | `number`                                                 | `152`   | Maximum height of dropdown in pixels            |
+| `className`      | `string`                                                 | -       | Additional CSS classes                          |

@@ -1,0 +1,88 @@
+import ColorSwatch from "../../components/ColorSwatch";
+
+# Colors
+
+All colors are defined as CSS variables (space-separated RGB) and exposed via Tailwind tokens.  
+Switch themes by toggling `data-theme="dark"` on `<html>`.
+
+## Primary
+
+#
+
+<div style={{ display: "grid", gap: 12 }}>
+  <ColorSwatch token="primary-white" label="Primary / White" />
+  <ColorSwatch token="primary-grey" label="Primary / Grey" />
+  <ColorSwatch token="primary-black" label="Primary / Black" />
+  <ColorSwatch token="primary-blue" label="Primary / Blue" />
+</div>
+
+## Neutrals
+
+#
+
+<div
+  style={{
+    display: "grid",
+    gap: 12,
+    gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))",
+  }}
+>
+  <ColorSwatch token="neutral-50" label="Neutral / 50" />
+  <ColorSwatch token="neutral-100" label="Neutral / 100" />
+  <ColorSwatch token="neutral-200" label="Neutral / 200" />
+  <ColorSwatch token="neutral-300" label="Neutral / 300" />
+  <ColorSwatch token="neutral-400" label="Neutral / 400" />
+  <ColorSwatch token="neutral-500" label="Neutral / 500" />
+  <ColorSwatch token="neutral-600" label="Neutral / 600" />
+  <ColorSwatch token="neutral-700" label="Neutral / 700" />
+  <ColorSwatch token="neutral-900" label="Neutral / 900" />
+</div>
+
+## Secondary
+
+#
+
+<div style={{display:'grid', gap:12, gridTemplateColumns:'repeat(auto-fit, minmax(240px, 1fr))'}}>
+  <ColorSwatch token="teal-500" label="Teal / 500" />
+  <ColorSwatch token="teal-700" label="Teal / 700" />
+  <ColorSwatch token="cyan-400" label="Cyan / 400" />
+
+{" "}
+
+<ColorSwatch token="blue-500" label="Blue / 500" />
+<ColorSwatch token="blue-600" label="Blue / 600" />
+<ColorSwatch token="navy-800" label="Navy / 800" />
+
+{" "}
+
+<ColorSwatch token="amber-500" label="Amber / 500" />
+<ColorSwatch token="amber-600" label="Amber / 600" />
+
+  <ColorSwatch token="red-500" label="Red / 500" />
+  <ColorSwatch token="red-600" label="Red / 600" />
+</div>
+
+---
+
+## Usage
+
+### Tailwind classes
+
+```tsx
+// background + hover using brand mapping
+<button className="brand-500 hover:brand-700 text-primary-white rounded-xl px-4 py-2">
+  CTA
+</button>
+```
+
+### CSS vars directly
+
+```css
+.button {
+  background: rgb(var(--primary-accent));
+  color: rgb(var(--primary-white));
+}
+.button:hover {
+  background: rgb(var(--primary-900));
+}
+```

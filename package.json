@@ -1,4 +1,6 @@
 {
+  "private": true,
+  "packageManager": "pnpm@10.14.0",
   "name": "@neopto/ui",
   "version": "0.1.0",
   "description": "NeoPTO UI components",
@@ -6,9 +8,6 @@
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
-  "sideEffects": [
-    "dist/index.css"
-  ],
   "files": [
     "dist"
   ],
@@ -19,12 +18,16 @@
       "require": "./dist/index.js",
       "default": "./dist/index.mjs"
     },
+    "./style.css": "./dist/index.css",
     "./dist/index.css": "./dist/index.css"
   },
+  "sideEffects": [
+    "dist/index.css"
+  ],
   "scripts": {
     "dev": "storybook dev -p 6006",
     "build": "tsup && pnpm run build:css",
-    "build:css": "tailwindcss -i ./src/styles.css -o ./dist/index.css --minify",
+    "build:css": "tailwindcss -c tailwind.config.cjs -i ./src/styles.css -o ./dist/index.css --minify",
     "sb:build": "storybook build -o storybook-static",
     "test": "vitest run",
     "release": "pnpm build && changeset publish"
@@ -44,9 +47,6 @@
     "@storybook/addon-docs": "^9.1.2",
     "@storybook/react": "9.1.2",
     "@storybook/react-vite": "9.1.2",
-    "@tailwindcss/cli": "^4.1.11",
-    "@tailwindcss/postcss": "^4.1.11",
-    "@testing-library/react": "^16.3.0",
     "@types/node": "^24.2.1",
     "@types/react": "^19.1.10",
     "@types/react-dom": "^19.1.7",
@@ -55,7 +55,7 @@
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "storybook": "9.1.2",
-    "tailwindcss": "^4",
+    "tailwindcss": "^3.4.15",
     "tsup": "^8.5.0",
     "typescript": "^5.9.2",
     "vite": "^5",

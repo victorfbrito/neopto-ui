@@ -1,0 +1,111 @@
+import TypeSpec from "../../components/TypeSpec";
+import { Typo } from "@neopto/ui";
+import Live from "../../components/Live";
+
+# Typography
+
+Guidelines and utilities for headings and body text.  
+All sizes are available as **semantic classes** like `neo-display-lg`, or you can use the `Typo` component provided by the library.
+
+> Make sure your app loads fonts (in the docs we use `next/font` to set `--font-display` for Poppins and `--font-body` for Roboto).
+
+### Display (Largest headings) - Poppins
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 12}}>
+      <Typo variant="display-lg">Display Large (57px)</Typo>
+      <Typo variant="display-md">Display Medium (45px)</Typo>
+      <Typo variant="display-sm">Display Small (36px)</Typo>
+    </div>
+  )
+}`}
+/>
+
+### Headlines - Poppins
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 12}}>
+      <Typo variant="headline-lg">Headline Large (32px)</Typo>
+      <Typo variant="headline-md">Headline Medium (28px)</Typo>
+      <Typo variant="headline-sm">Headline Small (24px)</Typo>
+    </div>
+  )
+}`}
+/>
+
+### Titles - Poppins
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 12}}>
+      <Typo variant="title-lg">Title Large (22px)</Typo>
+      <Typo variant="title-md">Title Medium (16px)</Typo>
+      <Typo variant="title-sm">Title Small (14px)</Typo>
+    </div>
+  )
+}`}
+/>
+
+### Labels - Poppins
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 12}}>
+      <Typo variant="label-lg">Label Large (14px)</Typo>
+      <Typo variant="label-md">Label Medium (12px)</Typo>
+      <Typo variant="label-sm">Label Small (11px)</Typo>
+    </div>
+  )
+}`}
+/>
+
+### Body Text - Roboto
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 12}}>
+      <Typo variant="body-lg">Body Large (16px) - Lorem ipsum dolor sit amet, consectetur adipiscing elit.</Typo>
+      <Typo variant="body-md">Body Medium (14px) - Lorem ipsum dolor sit amet, consectetur adipiscing elit.</Typo>
+      <Typo variant="body-sm">Body Small (12px) - Lorem ipsum dolor sit amet, consectetur adipiscing elit.</Typo>
+    </div>
+  )
+}`}
+/>
+
+## Usage
+
+### Use with Typo
+
+```tsx
+import "@neopto/ui/style.css";
+import { Typo } from "@neopto/ui";
+
+export default function Page() {
+  return (
+    <div className="neo-root">
+      <Typo variant="headline-lg">Hello World</Typo>;
+      <Typo variant="body-md>
+        Body copy goes here. Use semantic classes for consistency.
+      </p>
+      <Typo variant="label-sm">Label</Typo>
+    </div>
+  );
+}
+```

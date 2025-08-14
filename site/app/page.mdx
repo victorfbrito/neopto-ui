@@ -1,0 +1,39 @@
+# NeoPTO UI
+
+Reusable React components with a tiny design system baked in.
+
+## Getting started
+
+Install the package:
+
+```bash
+pnpm add @neopto/ui
+```
+
+Import the CSS **once** at your app root:
+
+```ts
+import "@neopto/ui/style.css";
+```
+
+Then use components anywhere:
+
+```tsx
+import { Button, Input, Chip, Link } from "@neopto/ui";
+
+export default function Example() {
+  return (
+    <div className="space-y-4">
+      <Button variant="primary">Save</Button>
+      <Input label="Email" placeholder="you@example.com" />
+      <Chip variant="success">Active</Chip>
+      <Link href="https://example.com">Visit Example</Link>
+    </div>
+  );
+}
+```
+
+## Next steps
+
+- Explore the Components section in the sidebar.
+- Open a PR with a new component and add a docs page under `/components/<name>/page.mdx`.

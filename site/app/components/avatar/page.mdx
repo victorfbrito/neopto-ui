@@ -1,0 +1,85 @@
+import { Avatar, AvatarGroup } from "@neopto/ui";
+
+# Avatar
+
+The `Avatar` component displays user initials or an image inside a circle. It supports small and medium sizes, and is easy to use.
+
+###
+
+<div style={{ display: "flex", gap: 16 }}>
+  <Avatar name="Chatty Owl" />
+  <Avatar name="Wise Cat" image="/assets/avatar/sample2.png" />
+  <Avatar name="Anonymous Rabbit" size="md" />
+  <Avatar name="Classy Penguin" image="/assets/avatar/sample3.png" size="md" />
+</div>
+
+## Usage
+
+```tsx
+<Avatar name="Chatty Owl" />
+<Avatar name="Wise Cat" image="/assets/avatar/sample2.png" />
+<Avatar name="Anonymous Rabbit" size="md" />
+<Avatar name="Classy Penguin" image="/assets/avatar/sample3.png" size="md" />
+```
+
+## Avatar Group
+
+You can group avatars together using `AvatarGroup`:
+
+#
+
+<AvatarGroup>
+  <Avatar name="Chatty Owl" />
+  <Avatar name="Wise Cat" image="/assets/avatar/sample2.png" />
+  <Avatar name="Lazy Dog" image="/assets/avatar/sample1.png" />
+</AvatarGroup>
+
+```tsx
+<AvatarGroup>
+  <Avatar name="Chatty Owl" />
+  <Avatar name="Wise Cat" image="/assets/avatar/sample2.png" />
+  <Avatar name="Lazy Dog" image="/assets/avatar/sample1.png" />
+</AvatarGroup>
+```
+
+You can also limit the number of avatars shown using the `max` property:
+
+#
+
+<AvatarGroup max={4}>
+  <Avatar name="Wise Cat" image="/assets/avatar/sample2.png" />
+  <Avatar name="Chatty Owl" />
+  <Avatar name="Lazy Dog" image="/assets/avatar/sample1.png" />
+  <Avatar name="Classy Penguin" image="/assets/avatar/sample3.png" />
+  <Avatar name="Anonymous Rabbit" />
+  <Avatar name="Quiet Chameleon" />
+</AvatarGroup>
+
+```tsx
+<AvatarGroup max={4}>
+  <Avatar name="Wise Cat" image="/assets/avatar/sample2.png" />
+  <Avatar name="Chatty Owl" />
+  <Avatar name="Lazy Dog" image="/assets/avatar/sample1.png" />
+  <Avatar name="Classy Penguin" image="/assets/avatar/sample3.png" />
+  <Avatar name="Anonymous Rabbit" />
+  <Avatar name="Quiet Chameleon" />
+</AvatarGroup>
+```
+
+## Props
+
+#### Avatar
+
+| Prop      | Type       | Default | Description                   |
+| --------- | ---------- | ------- | ----------------------------- |
+| name      | string     |         | name to display initials from |
+| image     | string     |         | Image URL (optional)          |
+| size      | 'sm'\|'md' | 'sm'    | Size of avatar                |
+| className | string     |         | Additional CSS classes        |
+
+#### AvatarGroup
+
+| Prop      | Type   | Default | Description                 |
+| --------- | ------ | ------- | --------------------------- |
+| max       | number |         | Maximum of Avatars to show. |
+| className | string |         | Additional CSS classes      |

@@ -1,0 +1,40 @@
+{
+  "name": "neopto-ui-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "predev": "pnpm -w build",
+    "prebuild": "pnpm -w build",
+    "vercel-build": "pnpm -w build && next build",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@codesandbox/sandpack-react": "^2",
+    "@neopto/ui": "workspace:*",
+    "next": "15.4.6",
+    "nextra": "^4.0.0",
+    "nextra-theme-docs": "^4.0.0",
+    "prism-react-renderer": "^2.4.1",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-live": "^4.1.8"
+  },
+  "devDependencies": {
+    "@codesandbox/sandpack-react": "^2",
+    "@eslint/eslintrc": "^3",
+    "@neopto/ui": "workspace:*",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.4.6",
+    "next": "latest",
+    "nextra": "^3",
+    "nextra-theme-docs": "^3",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "^5"
+  }
+}

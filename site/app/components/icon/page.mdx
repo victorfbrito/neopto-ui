@@ -1,0 +1,109 @@
+import Live from "../Live";
+import IconGrid from "../IconGrid";
+import { Link, Icon } from "@neopto/ui";
+
+# Icon
+
+Material Symbols (Rounded) with fixed design settings:
+
+###
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', gap: 8, flexWrap: 'wrap'}}>
+  <Icon name="home" />
+  <Icon name="favorite" />
+  <Icon name="search" />
+  <Icon name="warning" />
+  <Icon name="error" />
+</div>
+  )
+}`}
+/>
+
+## Usage
+
+Load the font once in your app head:
+
+```tsx
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24..48,100..700,0..1,-50..200"
+/>
+```
+
+Then import the component and use it anywhere in your app:
+
+```tsx
+import { Icon } from "@neopto/ui";
+
+<Icon name="home" />                 // defaults: FILL 0, wght 300, GRAD 0, opsz 24
+<Icon name="warning" className="text-amber-500" />
+<Icon name="check_circle" size={32} />
+```
+
+## Gallery
+
+Check the complete list <Link href="https://fonts.google.com/icons" target="_blank" rel="noopener noreferrer">here</Link>
+
+export const icons = [
+  "home",
+  "search",
+  "person",
+  "settings",
+  "close",
+  "check",
+  "clear",
+  "menu",
+  "more_vert",
+  "favorite",
+  "favorite_border",
+  "star",
+  "star_outline",
+  "visibility",
+  "visibility_off",
+  "lock",
+  "lock_open",
+  "download",
+  "upload",
+  "share",
+  "refresh",
+  "calendar_today",
+  "schedule",
+  "notifications",
+  "notifications_off",
+  "error",
+  "error_outline",
+  "help",
+  "help_outline",
+  "arrow_back",
+  "arrow_forward",
+  "chevron_right",
+  "expand_more",
+  "play_arrow",
+  "pause",
+  "stop",
+  "skip_next",
+  "skip_previous",
+  "volume_up",
+  "volume_off",
+  "mic",
+  "mic_off",
+  "camera_alt",
+  "photo",
+  "image",
+  "map",
+  "place",
+  "location_on",
+  "phone",
+  "mail",
+  "chat",
+  "send",
+  "link",
+  "attachment",
+  "shopping_cart",
+  "payment",
+];
+
+<IconGrid icons={icons} />

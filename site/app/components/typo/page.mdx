@@ -1,0 +1,131 @@
+import Live from "../Live";
+
+# Typo
+
+Typography component that provides consistent text styling across your application with 15 predefined variants and dynamic font-weight control.
+
+###
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 16}}>
+      <Typo variant="display-lg">Display Large</Typo>
+      <Typo variant="headline-md">Headline Medium</Typo>
+      <Typo variant="title-sm">Title Small</Typo>
+      <Typo variant="body-lg">Body Large - This is regular body text</Typo>
+      <Typo variant="label-md">Label Medium</Typo>
+    </div>
+  )
+}`}
+/>
+## Usage
+
+```tsx
+import { Typo } from "@neopto/ui";
+<Typo variant="headline-lg">Hello World</Typo>;
+```
+
+## Examples
+
+### Basic usage
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 12}}>
+<Typo variant="headline-lg">Page Title</Typo>
+<Typo variant="body-md">Regular paragraph text</Typo>
+<Typo variant="label-sm">Small label text</Typo>
+    </div>
+  )
+}`}
+/>
+
+```tsx
+<Typo variant="headline-lg">Page Title</Typo>
+<Typo variant="body-md">Regular paragraph text</Typo>
+<Typo variant="label-sm">Small label text</Typo>
+```
+
+### With font-weight override
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 12}}>
+<Typo variant="title-md" bold="semibold">Semibold Title</Typo>
+<Typo variant="body-lg" bold="bold">Bold body text</Typo>
+<Typo variant="label-lg" bold="normal">Normal weight label</Typo>
+    </div>
+  )
+}`}
+/>
+
+```tsx
+<Typo variant="title-md" bold="semibold">Semibold Title</Typo>
+<Typo variant="body-lg" bold="bold">Bold body text</Typo>
+<Typo variant="label-lg" bold="normal">Normal weight label</Typo>
+```
+
+### With custom styling
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', flexDirection: 'column', gap: 12}}>
+<Typo variant="headline-md" className="text-blue-600 underline">
+  Custom styled headline
+</Typo>
+    </div>
+  )
+}`}
+/>
+
+```tsx
+<Typo variant="headline-md" className="underline">
+  Custom styled headline
+</Typo>
+```
+
+## Typography Scale Reference
+
+| Variant       | Font Size | Line Height | Font Weight | Font Family |
+| ------------- | --------- | ----------- | ----------- | ----------- |
+| `display-lg`  | 57px      | 64px        | 400         | Poppins     |
+| `display-md`  | 45px      | 52px        | 400         | Poppins     |
+| `display-sm`  | 36px      | 44px        | 400         | Poppins     |
+| `headline-lg` | 32px      | 40px        | 400         | Poppins     |
+| `headline-md` | 28px      | 36px        | 400         | Poppins     |
+| `headline-sm` | 24px      | 32px        | 400         | Poppins     |
+| `title-lg`    | 22px      | 28px        | 400         | Poppins     |
+| `title-md`    | 16px      | 24px        | 500         | Poppins     |
+| `title-sm`    | 14px      | 20px        | 500         | Poppins     |
+| `label-lg`    | 14px      | 20px        | 500         | Poppins     |
+| `label-md`    | 12px      | 16px        | 500         | Poppins     |
+| `label-sm`    | 11px      | 16px        | 500         | Poppins     |
+| `body-lg`     | 16px      | 24px        | 400         | Roboto      |
+| `body-md`     | 14px      | 20px        | 400         | Roboto      |
+| `body-sm`     | 12px      | 16px        | 400         | Roboto      |
+
+## Props
+
+The Typo component accepts the following props:
+
+- `variant` - Typography variant (required)
+  - Display: `'display-lg' | 'display-md' | 'display-sm'`
+  - Headlines: `'headline-lg' | 'headline-md' | 'headline-sm'`
+  - Titles: `'title-lg' | 'title-md' | 'title-sm'`
+  - Labels: `'label-lg' | 'label-md' | 'label-sm'`
+  - Body: `'body-lg' | 'body-md' | 'body-sm'`
+- `bold` - Font weight override (`'normal' | 'medium' | 'semibold' | 'bold'`)
+- `className` - Additional CSS classes
+- `children` - Text content to display
+- All other standard span attributes (`onClick`, `style`, etc.)
+- Color Inheritance: The Typo component automatically inherits text color from its parent

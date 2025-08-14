@@ -1,0 +1,56 @@
+import Live from "../Live";
+
+# Link
+
+A simple link component that renders an anchor tag with underline styling.
+
+###
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16}}>
+      <Link href="https://example.com" target="_blank">Visit Example</Link>
+    </div>
+  )
+}`}
+/>
+## Usage
+
+```tsx
+import { Link } from "@neopto/ui";
+<Link href="https://example.com">Visit Example</Link>;
+```
+
+## Examples
+
+### Basic link
+
+```tsx
+<Link href="https://example.com">Basic Link</Link>
+```
+
+### External link with target blank
+
+```tsx
+<Link href="https://example.com" target="_blank" rel="noopener noreferrer">
+  External Link
+</Link>
+```
+
+### Link with custom styling
+
+```tsx
+<Link href="/internal-page" className="text-blue-500 font-semibold">
+  Custom Styled Link
+</Link>
+```
+
+## Props
+
+The Link component accepts all standard HTML anchor (`<a>`) attributes:
+
+- `href` - The URL the link points to
+- `target` - Where to open the link (e.g., "\_blank" for new tab)
+- `rel` - Relationship between current and linked document
+- `className` - Additional CSS classes

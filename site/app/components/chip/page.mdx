@@ -1,0 +1,87 @@
+import Live from "../Live";
+import { Link } from "@neopto/ui";
+
+# Chip
+
+Chips are compact elements that represent an input, attribute, or action.
+
+###
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', gap: 8, flexWrap: 'wrap'}}>
+      <Chip variant="success">Success</Chip>
+      <Chip variant="warning">Warning</Chip>
+      <Chip variant="error">Error</Chip>
+      <Chip variant="light">Light</Chip>
+      <Chip variant="dark">Dark</Chip>
+    </div>
+  )
+}`}
+/>
+
+## Usage
+
+```tsx
+import { Chip } from "@neopto/ui";
+
+<div>
+  <Chip variant="success">Success</Chip>
+  <Chip variant="warning">Warning</Chip>
+  <Chip variant="error">Error</Chip>
+  <Chip variant="light">Light</Chip>
+  <Chip variant="dark">Dark</Chip>
+</div>;
+```
+
+## Variants
+
+Chips come in five variants:
+
+- `success` - For positive states or completed actions
+- `warning` - For caution or pending states
+- `error` - For error states or failed actions
+- `light` - Light gray background with white text
+- `dark` - White background with dark text
+
+## With Icons
+
+Chips can display Material Symbol icons before the text:
+
+#
+
+<Live
+  code={`function App() {
+  return (
+    <div style={{padding: 16, display: 'flex', gap: 8, flexWrap: 'wrap'}}>
+      <Chip variant="success" icon="check_circle">Completed</Chip>
+      <Chip variant="warning" icon="warning">Warning</Chip>
+      <Chip variant="error" icon="cancel">Error</Chip>
+      <Chip variant="light" icon="info">Info</Chip>
+    </div>
+  )
+}`}
+/>
+
+```tsx
+<Chip variant="success" icon="check_circle">Completed</Chip>
+<Chip variant="warning" icon="warning">Warning</Chip>
+<Chip variant="error" icon="cancel">Error</Chip>
+<Chip variant="light" icon="info">Info</Chip>
+```
+
+### Custom styling
+
+```tsx
+<Chip className="custom-class">Custom</Chip>
+```
+
+## Props
+
+The Chip component accepts the following props:
+
+- `variant` - The visual style variant (`'success' | 'warning' | 'error' | 'light' | 'dark'`)
+- `icon` - Optional icon name to display before text. See all options [here](https://fonts.google.com/icons)
+- `className` - Additional CSS classes
+- `children` - The text content rendered using the Typo component
