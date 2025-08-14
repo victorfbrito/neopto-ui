@@ -1,3 +1,17 @@
+# dependencies / builds
+node_modules/
+dist/
+.out/
+.next/
+.storybook-out/
+.turbo/
+.vercel/
+pnpm-lock.yaml # keep if you want exact lock; remove this line to commit it
+# local caches
+.pnpm-store/
+.cache/
+# misc
+.DS_Store
 # Dependencies
 node_modules/
 npm-debug.log*
